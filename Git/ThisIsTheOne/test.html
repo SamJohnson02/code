@@ -1,0 +1,30 @@
+<div data-automation-id="formField-addressSection_addressLine1" class="css-7t35fz">
+  <label for="input-7" class="css-1rncms5">
+    <span>Address Line 1<abbr aria-hidden="true" class="css-1fc83zd">*</abbr></span>
+  </label>
+  <div class="css-15rz5ap">
+    <div style="width: 100%; max-width: 344px; min-width: 280px;"></div>
+      <input type="text" data-automation-id="addressSection_addressLine1" id="input-7" aria-required="true" class="css-ilrio6" value="9530 10th St Ln N">
+    </div>
+    <div style="width: 100%; max-width: 344px; min-width: 280px;"></div>
+  </div>
+</div>
+
+<script>
+  function getDataAutomationIdBySpanText(spanText) {
+    const spans = document.querySelectorAll('span');
+    for (let span of spans) {
+      if (span.textContent.trim() === spanText) {
+        const parentDiv = span.closest('div[data-automation-id]');
+        if (parentDiv) {
+          return parentDiv.getAttribute('data-automation-id');
+        }
+      }
+    }
+    return null;
+  }
+
+  // Example usage:
+  const dataAutomationId = getDataAutomationIdBySpanText('Address Line 1');
+  console.log(dataAutomationId); // Output: data-automation-id value or null
+</script>

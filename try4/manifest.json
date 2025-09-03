@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix Comment try4",
+  "version": "1.0",
+  "description": "Add a comment section for Netflix movies.",
+  "permissions": [
+    "activeTab",
+    "tabs"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://www.netflix.com/*"],
+      "js": ["app.js"],
+      "css": ["main.css"] 
+    }
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_security_policy":"script-src 'self' https://www.gstatic.com/ https://*.firebaseio.com https://www.googleapis.com; object-src 'self'"
+}

@@ -1,0 +1,25 @@
+body {
+    background-image: linear-gradient(to left, red, lightblue);
+    border-color: aliceblue;
+    padding: 50px;
+    margin: 10px;
+    
+}
+
+p {
+    text-align: center;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+div {
+    background-image: linear-gradient(to right, red, lightblue);
+    border: 3px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

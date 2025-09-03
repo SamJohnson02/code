@@ -1,0 +1,22 @@
+function getDataAutomationIdBySpanText(targetText) {
+  const spans = document.querySelectorAll('span');
+
+  spans.forEach(span => {
+    if (span.textContent.includes(targetText)) {
+      const parent = span.parentElement;
+      const parentSibling = parent.nextElementSibling;
+      const childDivs = parentSibling.children;
+      Array.from(childDivs).forEach(childDiv => {
+        const grandChildDivs = childDiv.children;
+        const firstGrandChildDiv = grandChildDivs[0];
+        if (firstGrandChildDiv) {
+          const specificElement = firstGrandChildDiv.getAttribute('data-automation-id');
+          if (specificElement) {
+            lib.push({ text: targetText, dataAutomationId: specificElement });
+            return;
+          }
+        }
+      });
+    }
+  });
+}

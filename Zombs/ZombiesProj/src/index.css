@@ -1,0 +1,194 @@
+body {
+  background-color: rgb(125, 125, 93);
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.topp {
+  display: flex;
+  background-color: white;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  height: fit-content;
+  position: relative;
+  max-height: 4em;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.title-container {
+  text-align: center;
+  height: fit-content;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.navbar {
+  display: flex;
+  height: fit-content;
+  align-items: center; /* Center items vertically */
+  padding-left: 2em;
+}
+
+.title a {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.homebtn {
+  padding: 1em;
+  margin: 0;
+  padding: 0;
+}
+
+.homebtn a {
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.dropbtn {
+  padding-left: 1em;
+  margin-left: 1em; /* Space between buttons */
+  height: fit-content;
+  cursor: pointer;
+}
+
+.image1 {
+  background-color: white;
+  
+}
+
+
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.dropdown-content a {
+  color: black;
+  text-decoration: none;
+  display: block;
+  padding: 12px 16px;
+  border-top: 1px solid black;
+}
+
+.dropdown-content .WaW {
+  border-top: 0 solid black;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+
+
+
+
+
+
+
+
+.pageIndex {
+  text-align: center;
+}
+
+.maps-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+ul.maps {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* Add spacing between items */
+  padding: 0;
+  margin: 0;
+}
+
+ul.maps li {
+  width: 225px;
+}
+
+ul.maps li a {
+  display: block;
+  padding: 15px;
+  border: 2px solid #000;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.1s, color 0.1s;
+}
+
+ul.maps li a:hover {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.gameIndex a {
+  box-shadow: 5px 5px 5px black;
+}
+
+.ePageIndex {
+  border: 3px solid black;
+  width: 70%;
+  background-color: rgb(235, 224, 206);
+  box-shadow: 5px 5px 5px black;
+  margin: 20px auto; /* This centers the element horizontally */
+  padding: 2em;
+}
+
+.ePageIndex h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.ePageIndex p {
+  margin-left: 2em;
+}
+
+.homePage, .homePage2, .homePage3 {
+  border: 3px solid black;
+  width: 70%;
+  background-color: rgb(235, 224, 206);
+  box-shadow: 5px 5px 5px black;
+  margin: 20px auto; /* This centers the element horizontally */
+  padding: 2em;
+}
+
+
+
+

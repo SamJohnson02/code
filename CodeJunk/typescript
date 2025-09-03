@@ -1,0 +1,42 @@
+Script started on Wed Sep  6 20:15:04 2023
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+[?1034hbash-3.2$ chsh -s /bin/bash
+Changing shell for samjohnson.
+Password for samjohnson: 
+chsh: Credentials could not be verified, user name or password is invalid.  Credentials could not be verified, user name or password is invalid.
+bash-3.2$ Script started on Wed Sep  6 22:08:28 2023
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+[?1034hbash-3.2$ ls
+Applications		Pictures		lol.txt
+Coin.js			Public			lol.word
+Desktop			cs161			thinkorswim
+Documents		cs162			typescript
+Downloads		eclipse			untitled folder
+Library			eclipse-workspace	web.html
+Movies			flask			website.html
+Music			lol.html		website.html.save
+PersonalProjects	lol.html.save
+bash-3.2$ 
+bash-3.2$ ls -a
+.			.vscode			cs161
+..			.zprofile		cs162
+.CFUserTextEncoding	.zsh_history		eclipse
+.DS_Store		.zsh_sessions		eclipse-workspace
+.Trash			Applications		flask
+.bash_history		Coin.js			lol.html
+.bash_sessions		Desktop			lol.html.save
+.cache			Documents		lol.txt
+.cups			Downloads		lol.word
+.eclipse		Library			thinkorswim
+.idlerc			Movies			typescript
+.lesshst		Music			untitled folder
+.npm			PersonalProjects	web.html
+.p2			Pictures		website.html
+.thinkorswim		Public			website.html.save
+bash-3.2$ 

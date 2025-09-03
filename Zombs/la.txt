@@ -1,0 +1,45 @@
+fix so when i hover over the CoDs button, the items show up
+
+  return (
+    <div className='topp'>
+      <nav className='navbar'>
+        <ul>
+          <li><h3><a href='/'>Home</a></h3></li>
+          <li className="dropdown">
+            <h3 className="dropbtn">CoDs</h3>
+            <div className="dropdown-content">
+            <a href="#">World at War</a>
+            <a href="#">BO1</a>
+            <a href="#">BO2</a>
+            <a href="/bo3">BO3</a>
+            <a href="/bo4">BO4</a>
+            <a href="#">Advanced Warfare</a>
+            <a href="#">Infinite Warfare</a>
+            <a href="#">World War II</a>
+            <a href="#">Black Ops Cold War</a>
+            <a href="#">Vanguard</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+      <h1 className='title'><a href="/">Zeaster Egg</a></h1>
+    </div>
+  );
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  background-color: #ffffff;
+  padding: 15px 15px;
+  border: 2px solid black;
+}
+
+.dropdown .dropbtn:hover .dropdown-content {
+  display: flex;
+}

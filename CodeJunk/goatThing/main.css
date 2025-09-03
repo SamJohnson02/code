@@ -1,0 +1,93 @@
+body {
+    background-color: red;
+
+}
+
+.name {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    font-size: 40px;
+    background-color: teal;
+    margin: 0 0 0 0;
+}
+
+.goat {
+    border: solid 5px black;
+    border-radius: 75px;
+    margin: 10px 100px 10px 100px;
+
+}
+
+.image {
+    text-align: center;
+   
+
+}
+
+p {
+    text-align: right;
+
+}
+
+body {
+    margin: 0;
+    padding: 0;
+  }
+
+  #goat1 {
+    transition: opacity 0.3s; /* Adds a smooth transition effect */
+  }
+  
+  #goat1:hover {
+    opacity: 0.8; /* Reduce the opacity when hovering over the image */
+  }
+  
+  #goat1:active {
+    opacity: 0.5; /* Further reduce the opacity when the image is actively clicked */
+  }
+
+  #goat2 {
+    transition: opacity 0.3s; /* Adds a smooth transition effect */
+  }
+  
+  #goat2:hover {
+    opacity: 0.8; /* Reduce the opacity when hovering over the image */
+  }
+  
+  #goat2:active {
+    opacity: 0.5; /* Further reduce the opacity when the image is actively clicked */
+  }
+
+  #goat3 {
+    transition: opacity 0.3s; /* Adds a smooth transition effect */
+  }
+  
+  #goat3:hover {
+    opacity: 0.8; /* Reduce the opacity when hovering over the image */
+  }
+  
+  #goat3:active {
+    opacity: 0.5; /* Further reduce the opacity when the image is actively clicked */
+  }
+
+  #displayText1 {
+    display: none; /* Hide the text initially */
+  }
+
+  #displayText2 {
+    display: none; /* Hide the text initially */
+  }
+
+  #displayText3 {
+    display: none; /* Hide the text initially */
+  }
+
+  .text {
+    text-align: center;
+    font-style: italic;
+    color: green;
+    font-size: 40px;
+
+  }
+

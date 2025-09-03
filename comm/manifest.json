@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "My Netflix Commenter",
+  "version": "1.0",
+  "description": "Add comments to Netflix movies.",
+  "permissions": ["storage", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["*://www.netflix.com/*"],
+    "js": ["content.js"]
+  }],
+  "action": {
+    "default_popup": "sidebar.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}
